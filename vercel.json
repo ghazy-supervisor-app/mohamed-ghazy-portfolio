@@ -1,1 +1,1 @@
-{"rewrites":[{"source":"/","destination":"/6-index.html"},{"source":"/me.jpg","destination":"/2-me.jpg"},{"source":"/og.jpg","destination":"/3-og.jpg"},{"source":"/favicon.png","destination":"/4-favicon.png"},{"source":"/Mohamed_Ghazy_CV.pdf","destination":"/5-Mohamed_Ghazy_CV.pdf"}]}
+{"rewrites":[{"source":"/","destination":"/1-index.html"},{"source":"/me.jpg","destination":"/2-me.jpg"},{"source":"/og.jpg","destination":"/3-og.jpg"},{"source":"/favicon.png","destination":"/4-favicon.png"},{"source":"/Mohamed_Ghazy_CV.pdf","destination":"/5-Mohamed_Ghazy_CV.pdf"}]}
